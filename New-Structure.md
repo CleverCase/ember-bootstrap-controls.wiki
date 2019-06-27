@@ -3,6 +3,7 @@ Suggested new format for addon:
 # tables/ 
 
 tables/basic
+
 tables/responsive
 
 # forms/
