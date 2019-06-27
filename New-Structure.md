@@ -1,12 +1,12 @@
 Suggested new format for addon:
 
-# tables/ 
+# components/tables/ 
 
 tables/basic
 
 tables/responsive
 
-# forms/
+# components/forms/
 **requires controls/button**
 
 form/basic - Basic form
@@ -59,14 +59,14 @@ forms/inputs/time
 
 forms/inputs/url
 
-# modals/ 
+# components/modals/ 
 modals/basic
 
 modals/ember-model **requires modals/form**
 
 modals/form **requires forms/**
 
-# controls/ 
+# components/controls/ 
 controls/button - Our async aware buttons
 
 controls/dropdown - https://ember-basic-dropdown.com/
